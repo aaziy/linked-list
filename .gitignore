@@ -1,0 +1,162 @@
+# ============================================================================
+# C++ COMPILATION OUTPUT
+# ============================================================================
+
+# Compiled Object files
+*.o
+*.obj
+*.out
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.exe.stackdump
+*.app
+a.out
+
+# ============================================================================
+# IDE & EDITOR FILES
+# ============================================================================
+
+# Visual Studio
+.vs/
+.vscode/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.sln.DotSettings
+x64/
+Debug/
+Release/
+
+# Code::Blocks
+*.layout
+*.depend
+*.cbp
+bin/
+obj/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# PyCharm
+.idea/
+*.iml
+
+# ============================================================================
+# OS & SYSTEM FILES
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash/
+
+# ============================================================================
+# BUILD ARTIFACTS
+# ============================================================================
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ============================================================================
+# DEBUG & PROFILING
+# ============================================================================
+
+# Debug symbols
+*.pdb
+*.dSYM/
+
+# ============================================================================
+# LOGS & TEMPORARY FILES
+# ============================================================================
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ============================================================================
+# MISC
+# ============================================================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Core dumps
+core
+core.*
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+# Compiled binaries
+linkedlist
+linkedlist.exe
+ll
+ll.exe
+
+# Test output
+test_output.txt
+output.txt
+
+# ============================================================================
+# KEEP THESE FILES
+# ============================================================================
+
+!*.cpp
+!*.h
+!*.hpp
+!*.c
+!README.md
+!LICENSE
+!.gitignore
+!Makefile
+!CMakeLists.txt
+!test*.cpp
+!tests/
